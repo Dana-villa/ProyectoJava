@@ -25,3 +25,5 @@ Este proyecto es una aplicación de consola desarrollada en **Java** para automa
 * `com.tecnostore.persistence`: Conexión a la BD y DAOs.
 * `com.tecnostore.util`: Validaciones y manejo de archivos de texto.
 * `com.tecnostore.service`: Lógica de negocio avanzada con Streams.
+
+![camptura](Java.jpg)
