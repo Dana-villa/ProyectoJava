@@ -122,3 +122,4 @@ public class Main {
         gestor.obtenerStockBajo().forEach(System.out::println);
     }
 }
+
